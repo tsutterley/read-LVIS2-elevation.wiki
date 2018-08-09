@@ -8,7 +8,7 @@ https://nsidc.org/data/icebridge/campaign_data_summary.html
 
 ### IceBridge LVIS   
 https://nsidc.org/data/ILVIS2  
-http://nsidc.org/data/ILVGH2  
+https://nsidc.org/data/ILVGH2  
 https://lvis.gsfc.nasa.gov/Data/DataStructure.html  
 Level-2 elevation datasets from NSIDC. The datasets are tab-delimited ascii and can be very large.  Some releases of the data were stored in a big-endian binary format (all reprocessed in 2014). LVIS geolocated Level-2 data are calculated from the full-waveform Level-1 product.  
 
