@@ -1,8 +1,4 @@
 Describes the programs and procedures to calculate elevation change rates from Level-2 Operation IceBridge Land, Vegetation and Ice Sensor (LVIS) data.  
-http://nsidc.org/data/blvis2   
-https://nsidc.org/data/docs/daac/icebridge/ilvis2/    
-https://lvis.gsfc.nasa.gov/Data/DataStructure.html    
-http://nsidc.org/data/docs/daac/icebridge/ilvgh2/  
 
 Acquire IceBridge LVIS data:  
 https://github.com/tsutterley/nsidc-earthdata
@@ -11,6 +7,9 @@ IceBridge Flight Summaries:
 https://nsidc.org/data/icebridge/campaign_data_summary.html  
 
 ### IceBridge LVIS   
+https://nsidc.org/data/ilvis2  
+http://nsidc.org/data/ilvgh2  
+https://lvis.gsfc.nasa.gov/Data/DataStructure.html  
 Level-2 elevation datasets from NSIDC. The datasets are tab-delimited ascii and can be very large.  Some releases of the data were stored in a big-endian binary format (all reprocessed in 2014). LVIS geolocated Level-2 data are calculated from the full-waveform Level-1 product.  
 
 #### LDS Version 1:  
