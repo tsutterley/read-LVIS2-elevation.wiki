@@ -82,7 +82,7 @@ Flag3|Flag indicating LVIS channel waveform contained in Level1B file
 
 ### `nsidc_convert_ILVIS2.py`
 
-- Program in `nsidc-earthdata` for converting the LVIS data from NSIDC to HDF5.  
+- Convert LVIS Level-2 data from NSIDC directly into HDF5 files.  
 - Will not download the ascii files locally.  
 
 ```bash
